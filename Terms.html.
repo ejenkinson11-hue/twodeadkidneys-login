@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Two Dead Kidneys Login - Terms of Service</title>
+<style>
+body {
+    background-color: #080808;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    padding: 25px;
+    line-height: 1.7;
+    max-width: 800px;
+    margin: auto;
+}
+h1 {
+    color: #ff6600;
+    text-align: center;
+}
+h2 {
+    color: #bb66ff;
+}
+.container {
+    border: 3px solid #9900ff;
+    border-radius: 15px;
+    padding: 20px;
+}
+a {
+    color: #ff6600;
+}
+</style>
+</head>
+<body>
+<div class="container">
+
+<h1>Two Dead Kidneys Login</h1>
+<h2>Terms of Service</h2>
+
+<p>Effective date: November 30, 2026</p>
+
+<h2>1. Acceptance of Terms</h2>
+<p>By using this application, you agree to these Terms of Service.</p>
+
+<h2>2. Application Purpose</h2>
+<p>This independent Android application is designed to provide TikTok authentication and display authorized basic profile information.</p>
+
+<h2>3. User Responsibilities</h2>
+<p>Users must comply with applicable laws and TikTok's terms of service. Users must not use this application to access accounts without authorization.</p>
+
+<h2>4. Third-Party Services</h2>
+<p>This application is independent and is not affiliated with, sponsored by, or endorsed by TikTok.</p>
+
+<h2>5. Availability</h2>
+<p>Application features may change or become unavailable due to maintenance, technical issues, or changes to third-party services.</p>
+
+<h2>6. Disclaimer</h2>
+<p>The application is provided as available, without guarantees of uninterrupted operation, to the extent permitted by applicable law.</p>
+
+<h2>7. Termination</h2>
+<p>Users may discontinue use of the application and revoke its authorized permissions through their TikTok account settings.</p>
+
+<h2>8. Privacy</h2>
+<p>Please review our <a href="privacy.html">Privacy Policy</a> for information about personal data.</p>
+
+<h2>9. Changes to Terms</h2>
+<p>These terms may be updated as the application develops.</p>
+
+</div>
+</body>
+</html>
